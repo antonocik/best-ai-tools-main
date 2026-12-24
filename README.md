@@ -1,15 +1,15 @@
 <div align="center">
 
-<a href="https://raunakpatil.com/radar"><img src="https://raunakpatil.com/img/radar-og.png" alt="Radar: the best AI tools on the radar" width="720"></a>
+<a href="https://antonocik.github.io/antono-portfolio/radar"><img src="https://raunakpatil.com/img/radar-og.png" alt="Radar: the best AI tools on the radar" width="720"></a>
 
 # Radar
 
 **The best AI tools on the radar, updated every week.**
 
 6,795 AI tools ranked by category, a Top 50, new releases, free and open-source picks.<br>
-Search them all, or describe what you need in plain words, on **[raunakpatil.com/radar](https://raunakpatil.com/radar)**.
+Search them all, or describe what you need in plain words, on **[antonocik.github.io/antono-portfolio/radar](https://antonocik.github.io/antono-portfolio/radar)**.
 
-[![Updated](https://img.shields.io/badge/updated-21_December_2026-111?style=flat-square)](https://raunakpatil.com/radar)
+[![Updated](https://img.shields.io/badge/updated-21_December_2026-111?style=flat-square)](https://antonocik.github.io/antono-portfolio/radar)
 [![AI tools](https://img.shields.io/badge/AI_tools-6%2C795-111?style=flat-square)](https://raunakpatil.com/ai-tools/)
 [![Open data](https://img.shields.io/badge/open_data-radar.json-111?style=flat-square)](https://raunakpatil.com/ai-tools/radar.json)
 
@@ -19,19 +19,19 @@ Search them all, or describe what you need in plain words, on **[raunakpatil.com
 
 **Ask Radar** in plain words, and it suggests the tools that fit, with a reason for each:
 
-<a href="https://raunakpatil.com/radar"><img src="assets/ask-radar.webp" alt="Ask Radar suggesting tools for turning a podcast into short clips"></a>
+<a href="https://antonocik.github.io/antono-portfolio/radar"><img src="assets/ask-radar.webp" alt="Ask Radar suggesting tools for turning a podcast into short clips"></a>
 
 **The latest in AI**: the newest headlines from nine sources (TechCrunch, The Verge, The Decoder, the AI labs' blogs and more), and the open models trending on Hugging Face this week:
 
-<a href="https://raunakpatil.com/radar"><img src="assets/radar.webp" alt="Radar's latest AI news and trending open models"></a>
+<a href="https://antonocik.github.io/antono-portfolio/radar"><img src="assets/radar.webp" alt="Radar's latest AI news and trending open models"></a>
 
 **The directory**: browse all of them, the Top 50 or the new releases, and filter by source, price and category:
 
-<a href="https://raunakpatil.com/radar"><img src="assets/directory.webp" alt="Radar's directory of AI tools"></a>
+<a href="https://antonocik.github.io/antono-portfolio/radar"><img src="assets/directory.webp" alt="Radar's directory of AI tools"></a>
 
 **On a phone**, and a page for every list and every well-known tool:
 
-<a href="https://raunakpatil.com/radar"><img src="assets/phones.webp" alt="Radar on a phone: the news, the tools and a tool's page"></a>
+<a href="https://antonocik.github.io/antono-portfolio/radar"><img src="assets/phones.webp" alt="Radar on a phone: the news, the tools and a tool's page"></a>
 
 <a href="https://raunakpatil.com/ai-tools/"><img src="assets/ai-tools-page.webp" alt="Radar's page of the best AI video tools"></a>
 
@@ -716,14 +716,14 @@ The most-starred AI projects on GitHub right now. [All open-source AI tools ↗]
 
 If your tool is on Radar, you're welcome to show it with this badge:
 
-<a href="https://raunakpatil.com/radar"><img src="https://raunakpatil.com/img/badges/listed-on-radar.svg" alt="Listed on Radar" height="32"></a>
+<a href="https://antonocik.github.io/antono-portfolio/radar"><img src="https://raunakpatil.com/img/badges/listed-on-radar.svg" alt="Listed on Radar" height="32"></a>
 
 ```html
-<a href="https://raunakpatil.com/radar"><img src="https://raunakpatil.com/img/badges/listed-on-radar.svg" alt="Listed on Radar" height="32"></a>
+<a href="https://antonocik.github.io/antono-portfolio/radar"><img src="https://raunakpatil.com/img/badges/listed-on-radar.svg" alt="Listed on Radar" height="32"></a>
 ```
 
 ```markdown
-[![Listed on Radar](https://raunakpatil.com/img/badges/listed-on-radar.svg)](https://raunakpatil.com/radar)
+[![Listed on Radar](https://raunakpatil.com/img/badges/listed-on-radar.svg)](https://antonocik.github.io/antono-portfolio/radar)
 ```
 
 ## Suggest a tool
@@ -732,12 +732,12 @@ Know an AI tool that should be here? [Suggest it](../../issues/new?template=sugg
 
 ## Open data
 
-Everything in this list comes from [radar.json](https://raunakpatil.com/ai-tools/radar.json), refreshed every week. You're free to use it in your own projects with a link back to [Radar](https://raunakpatil.com/radar).
+Everything in this list comes from [radar.json](https://raunakpatil.com/ai-tools/radar.json), refreshed every week. You're free to use it in your own projects with a link back to [Radar](https://antonocik.github.io/antono-portfolio/radar).
 
 ---
 
 <div align="center">
 
-Kept by [Raunak Patil](https://raunakpatil.com) · Last updated 21 December 2026 · [raunakpatil.com/radar](https://raunakpatil.com/radar)
+Kept by [Raunak Patil](https://raunakpatil.com) · Last updated 21 December 2026 · [antonocik.github.io/antono-portfolio/radar](https://antonocik.github.io/antono-portfolio/radar)
 
 </div>

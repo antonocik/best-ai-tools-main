@@ -601,7 +601,7 @@ for (const p of pages) {
 // each week, and free for anyone to use with a link back
 const pub = (t) => ({ name: t.n, url: t.u, about: t.d, plain: kept[keyFor(t)] ? undash(kept[keyFor(t)]) : undefined, category: t.c, price: t.p, from: t.src === 'pick' ? 'hand-picked' : { gh: 'github', hf: 'hugging-face', ph: 'product-hunt' }[t.src], stars: t.src === 'gh' ? t.pop : undefined, likes: t.src === 'hf' ? t.pop : undefined, upvotes: t.src === 'ph' ? t.pop : undefined, released: t.rel || undefined, rank: t.rank, mine: t.mine || undefined, page: t.page ? SITE + t.page : undefined });
 writeFileSync(at('ai-tools/radar.json'), `${JSON.stringify({
-  about: 'Radar (raunakpatil.com/radar): the best AI tools on the radar, updated every week. Free to use with a link to https://raunakpatil.com/radar',
+  about: 'Radar (antonocik.github.io/antono-portfolio/radar): the best AI tools on the radar, updated every week. Free to use with a link to https://antonocik.github.io/antono-portfolio/radar',
   updated: TODAY, total: all.length,
   categories: Object.fromEntries(Object.keys(CATS).map((c) => [c, { name: CATS[c], title: `Best ${CAT_PAGE[c].h}`, page: SITE + catLink(c), size: catSize(c), tools: ranked[c].slice(0, 40).map(pub) }])),
   top50: top.map(pub),
