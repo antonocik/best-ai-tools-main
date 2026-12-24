@@ -1,7 +1,7 @@
 // Copy of raunakpatil.github.io/scripts/build-radar-page.mjs with the Radar home SEO fixes.
 // This README repo does not serve the page. Copy this file to that path and run it there.
 //
-// Builds radar.html — what raunakpatil.com/radar serves — from index.html: the same site, with Radar's own title,
+// Builds radar.html — what antonocik.github.io/antono-portfolio/radar serves — from index.html: the same site, with Radar's own title,
 // description and address, and a plain list of the hand-picked tools and the latest headlines for search engines that
 // don't run the page's script (the script shows the real page instead; html.js hides the list). Run it whenever
 // index.html changes, before deploying — the Refresh Radar Action runs it too, to keep the list current:
@@ -27,8 +27,8 @@ page = swap(page, /<title>[^<]*<\/title>/, `<title>${esc(TITLE)}</title>`);
 page = swap(page, /<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(DESC)}">`);
 page = swap(page, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(TITLE)}">`);
 page = swap(page, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(DESC)}">`);
-page = swap(page, /<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://raunakpatil.com/radar">');
-page = swap(page, /<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://raunakpatil.com/radar">');
+page = swap(page, /<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://antonocik.github.io/antono-portfolio/radar">');
+page = swap(page, /<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://antonocik.github.io/antono-portfolio/radar">');
 page = swap(page, /<meta property="og:image" content="[^"]*">/, '<meta property="og:image" content="https://raunakpatil.com/img/radar-og.png">');
 page = swap(page, /<meta property="og:image:alt" content="[^"]*">/, '<meta property="og:image:alt" content="Radar: the best AI tools on the radar">');
 page = swap(page, /<meta name="twitter:card" content="summary_large_image">/, `<meta name="twitter:card" content="summary_large_image">
@@ -37,7 +37,7 @@ page = swap(page, /<meta name="twitter:card" content="summary_large_image">/, `<
   <meta name="twitter:image" content="https://raunakpatil.com/img/radar-og.png">
   <meta name="twitter:image:alt" content="Radar: the best AI tools on the radar">`);
 // (what the page is, for search engines: a collection of AI tools that can be searched)
-const LD = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Radar', alternateName: 'Best AI Tools on the Radar', url: 'https://raunakpatil.com/radar', description: DESC, potentialAction: { '@type': 'SearchAction', target: 'https://raunakpatil.com/radar?q={q}', 'query-input': 'required name=q' } };
+const LD = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Radar', alternateName: 'Best AI Tools on the Radar', url: 'https://antonocik.github.io/antono-portfolio/radar', description: DESC, potentialAction: { '@type': 'SearchAction', target: 'https://antonocik.github.io/antono-portfolio/radar?q={q}', 'query-input': 'required name=q' } };
 page = swap(page, /<\/head>/, `  <script type="application/ld+json">${JSON.stringify(LD)}</script>\n</head>`);
 
 const cats = tools.categories;

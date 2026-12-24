@@ -9,7 +9,7 @@ const R = process.argv[2]
   ? JSON.parse(readFileSync(process.argv[2], 'utf8'))
   : await (await fetch(SRC, { signal: AbortSignal.timeout(30000) })).json();
 
-const RADAR = 'https://raunakpatil.com/radar';
+const RADAR = 'https://antonocik.github.io/antono-portfolio/radar';
 const PRICE = { free: 'Free', freemium: 'Free plan', paid: 'Paid', open: 'Open source', na: 'See site' };
 const fmt = (n) => Number(n).toLocaleString('en-US');
 const short = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${(n / 1e3).toFixed(n >= 1e4 ? 0 : 1)}k` : String(n));
@@ -42,7 +42,7 @@ const md = `<div align="center">
 **The best AI tools on the radar, updated every week.**
 
 ${fmt(R.total)} AI tools ranked by category, a Top 50, new releases, free and open-source picks.<br>
-Search them all, or describe what you need in plain words, on **[raunakpatil.com/radar](${RADAR})**.
+Search them all, or describe what you need in plain words, on **[antonocik.github.io/antono-portfolio/radar](${RADAR})**.
 
 [![Updated](https://img.shields.io/badge/updated-${encodeURIComponent(day.replace(/ /g, '_'))}-111?style=flat-square)](${RADAR})
 [![AI tools](https://img.shields.io/badge/AI_tools-${fmt(R.total).replace(/,/g, '%2C')}-111?style=flat-square)](${R.pages.hub})
@@ -141,7 +141,7 @@ Everything in this list comes from [radar.json](https://raunakpatil.com/ai-tools
 
 <div align="center">
 
-Kept by [Raunak Patil](https://raunakpatil.com) · Last updated ${day} · [raunakpatil.com/radar](${RADAR})
+Kept by [Raunak Patil](https://raunakpatil.com) · Last updated ${day} · [antonocik.github.io/antono-portfolio/radar](${RADAR})
 
 </div>
 `;
